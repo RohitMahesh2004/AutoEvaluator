@@ -7,6 +7,9 @@ An agentic auto-grading pipeline using LangChain + LangGraph (A2A) + MCP Protoco
 Auto-Eval is a sophisticated multi-agent system for automated evaluation of student answers. It leverages **Agent-to-Agent (A2A) communication** through LangGraph and exposes its functionality via the **Model Context Protocol (MCP)** server, enabling seamless integration with external systems and tools.
 
 ## Architecture
+<p align="center">
+<img width="1823" height="1338" alt="image" src="https://github.com/user-attachments/assets/b329b26c-9eec-4de3-aba2-c3db30263e43" />
+</p>
 
 ### Agent-to-Agent (A2A) Protocol
 
@@ -200,8 +203,5 @@ ruff check src/
 
 ## License
 
-[Add your license information here]
+This project is released under the **MIT License**.  
 
-## Contributing
-
-[Add contribution guidelines here]
